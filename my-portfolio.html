@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Developer - 3D Portfolio</title>
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">DEV.PORTFOLIO</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">Creative Web Developer</span>
+            <h1>Hi, I am <span>NANDANI GAUTAM</span></h1>
+            <h2>I am a <span class="typing-text" id="typing"></span></h2>
+            <p>I build modern, fast, and interactive 3D websites that deliver engaging user experiences.</p>
+            <div class="btn-group">
+                <a href="#projects" class="btn-primary">View Projects</a>
+                <a href="#contact" class="btn-secondary">Contact Me</a>
+            </div>
+        </div>
+
+        <!-- 3D Tilt Card -->
+        <div class="tilt-wrapper">
+            <div class="tilt-card" id="tiltCard">
+                <!-- Replace 'src' with your own image file name (e.g., myphoto.jpg) -->
+                <img src="image_498050c8.jpg" alt="Profile Photo" class="card-img">
+                <div class="card-info">
+                    <h3>Your Name</h3>
+                    <p>Creative Developer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-heading">About <span>Me</span></h2>
+        <p class="about-text">
+            I am a passionate web developer who loves building creative and interactive web designs using HTML, CSS, and JavaScript. My focus is always on writing clean code and crafting smooth user interfaces.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-heading">My <span>Skills</span></h2>
+        <div class="grid-3">
+            <div class="feature-card">
+                <h3>HTML5 & CSS3</h3>
+                <p>Responsive web layouts using Flexbox, CSS Grid, and smooth keyframe animations.</p>
+            </div>
+            <div class="feature-card">
+                <h3>JavaScript (ES6+)</h3>
+                <p>Dynamic features, DOM manipulation, 3D tilt effects, and interactive web applications.</p>
+            </div>
+            <div class="feature-card">
+                <h3>tailwind css</h3>
+                <p>Efficient styling with utility-first approach and customizable design system.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Bootstrap</h3>
+                <p>Responsive web design with pre-built components and a mobile-first approach.</p>
+            </div>
+            <div class="feature-card">
+                <h3>React</h3>
+                <p>Building modern web applications with component-based architecture and efficient state management.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Next.js</h3>
+                <p>Server-side rendering and static site generation for high-performance web applications.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="section-heading">Featured <span>Projects</span></h2>
+        <div class="grid-3">
+            <div class="feature-card">
+                <h3>3D Portfolio Website</h3>
+                <p>Interactive personal portfolio featuring cursor-driven 3D tilt animations and auto-typing text.</p>
+            </div>
+            <div class="feature-card">
+                <h3>E-Commerce Landing Page</h3>
+                <p>Modern online store interface with product previews and dynamic shopping cart logic.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Weather Dashboard App</h3>
+                <p>Real-time weather forecast application built with JavaScript and REST APIs.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-heading">Get In <span>Touch</span></h2>
+        <div class="contact-box">
+            <p>Have a project in mind or want to collaborate? Reach out directly:</p>
+            <p class="email-text">nandani.gautam@email.com</p>
+        </div>
+    </section>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
